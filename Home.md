@@ -26,6 +26,7 @@ A BPMN 2.0 compliant workflow engine for PHP
 * Flow objects
   * Activities
     * Tasks
+    * Service tasks
   * Events
     * Start events
     * End events
@@ -48,13 +49,13 @@ Add the dependency to `phpmentors/workflower` into your `composer.json` file as 
 **Stable version:**
 
 ```
-composer require phpmentors/workflower "1.1.*"
+composer require phpmentors/workflower "1.2.*"
 ```
 
 **Development version:**
 
 ```
-composer require phpmentors/workflower "~1.2@dev"
+composer require phpmentors/workflower "~1.3@dev"
 ```
 
 ## Documentation
