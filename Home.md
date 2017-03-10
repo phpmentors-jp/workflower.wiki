@@ -27,17 +27,20 @@ A BPMN 2.0 workflow engine for PHP
   * Activities
     * Tasks
     * Service tasks
+    * Send tasks
   * Events
     * Start events
     * End events
   * Gateways
     * Exclusive gateways
+* Swimlanes
+  * Lanes
 
 ## Requirements
 
 * PHP `5.3.9` or greater
 * [Domain Kata](https://github.com/phpmentors-jp/domain-kata/wiki) `1.4.0` or greater
-* [Stagehand_FSM](https://github.com/piece/stagehand-fsm/wiki) `2.4.0` or greater
+* [Stagehand_FSM](https://github.com/piece/stagehand-fsm/wiki) `2.5.0` or greater
 * [Symfony Expression Language component](http://symfony.com/doc/current/components/expression_language/index.html) `2.7.0` or greater
 
 ## Installation
@@ -49,13 +52,13 @@ Add the dependency to `phpmentors/workflower` into your `composer.json` file as 
 **Stable version:**
 
 ```
-composer require phpmentors/workflower "1.2.*"
+composer require phpmentors/workflower "1.3.*"
 ```
 
 **Development version:**
 
 ```
-composer require phpmentors/workflower "~1.3@dev"
+composer require phpmentors/workflower "~2.0@dev"
 ```
 
 ## Documentation
@@ -81,7 +84,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2015-2016 KUBO Atsuhiro and [contributors](https://github.com/phpmentors-jp/workflower/wiki/Contributors), All rights reserved.
+Copyright (c) 2015-2017 KUBO Atsuhiro and [contributors](https://github.com/phpmentors-jp/workflower/wiki/Contributors), All rights reserved.
 
 ## License
 
